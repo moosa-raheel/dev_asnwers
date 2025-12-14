@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+<div class="wrapper h-screen w-full fixed z-[-99]"></div>
+<div class="video fixed w-full h-full z-[-100]">
+    <video src="{% static "videos/bg.mp4" %}" class="w-full h-full object-cover" autoplay muted loop></video>
+</div>
+<header class="w-full h-screen flex justify-center items-center flex-col">
+<h1 class="text-white text-7xl ff text-center">Welcome to the world of <br> developers</h1>
+<button class="text-white border py-2 px-16 rounded-full my-5 cursor-pointer">Join Us</button>
+</header>
+<div class="box h-screen w-full flex">
+    <div class="content w-1/2  flex justify-center items-center">
+        <div class="w-[80%]">
+        <h1 class="text-white text-8xl ff my-5">About</h1>
+        <p class="text-white italic text-lg">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut sapiente magnam exercitationem. Possimus mollitia labore praesentium totam incidunt, tenetur ducimus eveniet libero, harum provident veniam accusamus atque cumque. Porro laudantium asperiores ratione repellat dignissimos doloribus sapiente, ducimus facilis facere obcaecati, earum iste, assumenda magnam. Reiciendis nam, libero assumenda ipsum similique provident vel optio iusto minus iste illo eum dolore itaque magnam laborum natus, eius et eveniet atque rerum incidunt quam expedita cupiditate obcaecati! Quisquam accusantium corporis quos ea architecto doloribus, pariatur soluta quae eius voluptates iste eos animi sint libero doloremque. Consequatur veritatis laborum necessitatibus tempora debitis excepturi voluptas fugiat.</p>
+        </div>
+    </div>
+    <div class="img w-1/2 flex justify-center items-center">
+        <img src="{% static "img/about.svg" %}" alt="" class="h-4/5">
+    </div>
+</div>
+
+{% endblock content %}
